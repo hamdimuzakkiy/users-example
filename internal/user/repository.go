@@ -6,7 +6,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/hamdimuzakkiy/users/pkg/userspb"
+	"github.com/hamdimuzakkiy/users-example/pkg/userspb"
 )
 
 var ErrNotFound = errors.New("user not found")

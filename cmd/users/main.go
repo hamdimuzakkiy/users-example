@@ -8,11 +8,11 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hamdimuzakkiy/users/internal/config"
-	"github.com/hamdimuzakkiy/users/internal/database"
-	"github.com/hamdimuzakkiy/users/internal/rpcjson"
-	"github.com/hamdimuzakkiy/users/internal/user"
-	"github.com/hamdimuzakkiy/users/pkg/userspb"
+	"github.com/hamdimuzakkiy/users-example/internal/config"
+	"github.com/hamdimuzakkiy/users-example/internal/database"
+	"github.com/hamdimuzakkiy/users-example/internal/rpcjson"
+	"github.com/hamdimuzakkiy/users-example/internal/user"
+	"github.com/hamdimuzakkiy/users-example/pkg/userspb"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/encoding"
 )

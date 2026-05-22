@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package users;
 
-option go_package = "github.com/hamdimuzakkiy/users/pkg/userspb";
+option go_package = "github.com/hamdimuzakkiy/users-example/pkg/userspb";
 
 service UserService {
   rpc CreateUser(CreateUserRequest) returns (UserResponse);

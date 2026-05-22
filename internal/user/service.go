@@ -5,7 +5,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/hamdimuzakkiy/users/pkg/userspb"
+	"github.com/hamdimuzakkiy/users-example/pkg/userspb"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )
